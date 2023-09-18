@@ -8,13 +8,13 @@ usethis::proj_activate(path)
 
 
 # Modify the DESCRIPTION ----------------------------------------------
-usethis::use_mit_license()
-
-
 usethis::use_package_doc()
+
+usethis::use_mit_license()
 
 usethis::use_package(package = "dplyr")
 usethis::use_package(package = "assertthat")
+usethis::use_package(package = "testthat")
 usethis::use_package(package = "ggplot2")
 usethis::use_package(package = "grDevices", type = "Suggests")
 usethis::use_dev_package(package = "Biobase", type = "Suggests", remote = "bioc::Biobase")

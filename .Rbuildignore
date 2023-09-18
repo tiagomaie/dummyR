@@ -1,3 +1,6 @@
 ^LICENSE\.md$
 ^\.init_setup\.r$
 ^\.update_setup\.r$
+^_pkgdown\.yml$
+^docs$
+^pkgdown$

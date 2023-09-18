@@ -30,6 +30,4 @@ build_package:
 gh_actions:
 	Rscript -e "usethis::use_pkgdown()"
 	Rscript -e "pkgdown::build_site()"
-	#Rscript -e 'usethis::use_github_pages(branch = "master", path = "/docs")'
-	#Rscript -e "usethis::use_pkgdown_github_pages()"
-	#Rscript -e "pkgdown::use_pkgdown_github_pages()"
+

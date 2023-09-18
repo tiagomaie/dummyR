@@ -1,0 +1,27 @@
+Package: dummyR
+Title: What the Package Does (One Line, Title Case)
+Version: 0.0.0.9000
+Authors@R: c(
+    person("First", "Last", , "first.last@example.com", role = c("aut", "cre"),
+           comment = c(ORCID = "YOUR-ORCID-ID")),
+    person("Tiago", "Maié", , "tiagomaie@hotmail.com", role = c("aut", "cre"))
+  )
+Description: What the package does (one paragraph).
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.2.3
+Imports: 
+    assertthat,
+    dplyr,
+    ggplot2,
+    grDevices
+Suggests: 
+    Biobase (>= 2.60.0),
+    testthat (>= 3.0.0)
+Remotes: 
+    bioc::Biobase
+Config/testthat/edition: 3
+Depends: 
+    R (>= 2.10)
+LazyData: true

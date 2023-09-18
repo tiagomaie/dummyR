@@ -21,7 +21,7 @@ install_package:
 	Rscript -e "devtools::install('.')"
 
 check_package:
-	Rscript -e "devtools::check(error_on='error')"
+	Rscript -e "devtools::check(error_on = 'error')"
 
 build_package:
 	Rscript -e "devtools::build('.')"
@@ -29,6 +29,7 @@ build_package:
 
 gh_actions:
 	Rscript -e "usethis::use_pkgdown()"
-	Rscript -e 'usethis::use_github_pages(branch="master", path="/docs")'
+	Rscript -e "pkgdown::build_site()"
+	#Rscript -e 'usethis::use_github_pages(branch = "master", path = "/docs")'
 	#Rscript -e "usethis::use_pkgdown_github_pages()"
 	#Rscript -e "pkgdown::use_pkgdown_github_pages()"

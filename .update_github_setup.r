@@ -7,8 +7,6 @@ usethis::gh_token_help()
 
 usethis::create_github_token() # opens browser window
 
-# Get your github token, should look something like this:
-## ghp_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
 
 gitcreds::gitcreds_set()
 
